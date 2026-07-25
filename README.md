@@ -15,7 +15,7 @@ Designing Web/AI enterprise applications at Veolia North America.
 
 ### 🚀 Featured Research & Projects
 
-#### [SBUnix — Coming Soon](https://compas.cs.stonybrook.edu/cse506-v3)
+#### [SBUnix — Bare-Metal RISC-V Operating System Kernel](https://github.com/angad-singh97/SBUnix)
 * **The Scope:** Full Unix-like OS from scratch — kernel, file system (TARFS), virtual memory, preemptive scheduling, COW fork(), and user-mode processes (ring 3).
 * **The Stack:** Shell (SBUsh), init, syscalls (fork, execve, pipe, etc.), and libc (sblibc). Built in C and assembly.
 
