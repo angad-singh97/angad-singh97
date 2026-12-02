@@ -1,7 +1,8 @@
 # Angad Singh | Systems Engineer
 
 **Building at the Hardware-Software Boundary.**
-MSCS at Stony Brook University (Graduated May 2026), specializing in **High-Performance Networking**, **Kernel Bypass**, and **Computer Architecture**.
+MSCS at Stony Brook University (Graduated May 2026), specializing in **Operating Systems**, **High-Performance Networking/Kernel Bypass**, and **Computer Architecture**.
+
 Designing Web/AI enterprise applications at Veolia North America.
 
 ---
@@ -44,7 +45,7 @@ Designing Web/AI enterprise applications at Veolia North America.
 ---
 
 ### 💼 Professional Experience
-* **Veolia North America:** Building scalable cloud observability infrastructure (AWS/Java).
+* **Veolia North America:** Building scalable cloud observability infrastructure (AWS/Java). Building out LLM/RAG/Agentic Enterprise Integrations.
 * **Volante Technologies:** Ex-Senior Software Engineer. Architected low-latency payment engines and led migration to Java 17.
 
 ---
